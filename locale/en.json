@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Daily plugin updates",
+    "description": "Checks installed third-party plugins once a day, for all or a chosen one or more, and installs compatible stable updates through the host plugin manager."
+  }
+}

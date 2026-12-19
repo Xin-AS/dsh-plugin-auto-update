@@ -1,0 +1,15 @@
+# Daily auto-update for third-party plugins installed from the npm registry.
+# Safe default: do nothing until the user explicitly chooses packages in the
+# plugin panel (or sets selectionMode: all). Change these values in the
+# profile's cordis.patch.yml to override the defaults; an HMR-enabled profile
+# reloads this plugin with the new configuration.
+- insert:
+    - id: plugin-auto-update
+      name: 'dsh-plugin-auto-update'
+      config:
+        enabled: true
+        intervalHours: 24
+        startupDelayMs: 15000
+        maxUpdatesPerRun: 10
+        selectionMode: selected
+        selectedPackages: []

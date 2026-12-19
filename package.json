@@ -1,0 +1,58 @@
+{
+  "name": "dsh-plugin-auto-update",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Checks installed third-party DSH plugins daily and installs compatible stable updates through the host plugin manager.",
+  "license": "MIT",
+  "author": "Xin-AS",
+  "homepage": "https://github.com/Xin-AS/dsh-plugin-auto-update#readme",
+  "bugs": {
+    "url": "https://github.com/Xin-AS/dsh-plugin-auto-update/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xin-AS/dsh-plugin-auto-update.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "plugin",
+    "updates",
+    "auto-update"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test --test-isolation=none \"test/*.test.mjs\""
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}

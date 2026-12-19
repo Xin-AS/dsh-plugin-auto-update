@@ -1,0 +1,14 @@
+node_modules/
+coverage/
+*.tgz
+*.log
+npm-debug.log*
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.tmp
